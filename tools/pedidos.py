@@ -1,6 +1,6 @@
 import json
 
-from database.delivery_data import PEDIDOS
+from database.consultas import buscar_pedido
 
 
 def consultar_pedido(pedido_id) -> str:
@@ -10,7 +10,7 @@ def consultar_pedido(pedido_id) -> str:
     except (TypeError, ValueError):
         return json.dumps({"erro": "Informe o número do pedido (apenas dígitos)."}, ensure_ascii=False)
 
-    pedido = PEDIDOS.get(str(numero)) 
+    pedido = buscar_pedido(pedido_id)
 
     if not pedido:
         return json.dumps(

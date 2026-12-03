@@ -1,16 +1,19 @@
 import json
 
-from database.delivery_data import CARDAPIO
+from database.consultas import buscar_produtos
+
+
 
 def consultar_cardapio(produto: str = "") -> str:
     """Consulta produtos cadastrados no cardápio."""
+    cardapio = buscar_produtos()
     
     #Padronizar o texto recebido
     busca = produto.strip().lower()
 
     #Procurar produtos que contenham o texto informado
     resultados = [
-        item for item in CARDAPIO
+        item for item in cardapio
         if busca in item["nome"].lower()
     ]
 
