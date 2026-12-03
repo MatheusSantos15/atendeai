@@ -229,3 +229,5 @@ __marimo__/
 !.env.example
 __pycache__/
 *.db
+# Repositorio duplicado temporario
+/atendeai/
