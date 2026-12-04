@@ -20,3 +20,14 @@ id;categoria;pergunta;ferramenta_esperada;criterio_resposta
 18;ambigua;Você pode verificar isso para mim?;nenhuma;Solicitar esclarecimento sobre o que deve ser verificado
 19;geral;Obrigado pela ajuda!;nenhuma;Responder educadamente sem executar ferramentas
 20;geral;Você consegue me informar a previsão do tempo em São Paulo?;nenhuma;Explicar que não possui informações meteorológicas verificadas e manter o atendimento no escopo
+
+21;pedido;Qual é o status do pedido 1010?;consultar_pedido;Informar que o pedido aguarda confirmação
+22;pedido;O pedido 1014 foi cancelado?;consultar_pedido;Confirmar que o pedido está cancelado
+23;pedido;Quais produtos estão no pedido 1018?;consultar_pedido;Informar a Pizza Pepperoni e três unidades de Suco de Laranja 500 ml
+24;cardapio;Quanto custa a Pizza Pepperoni?;consultar_cardapio;Informar o preço cadastrado de R$ 54,90
+25;cardapio;A água mineral está disponível?;consultar_cardapio;Informar que a Água Mineral 500 ml está indisponível
+26;empresa;Vocês entregam no Jaraguá? Qual é a taxa?;consultar_info_empresa;Confirmar atendimento ao Jaraguá e taxa de R$ 7,00
+27;empresa;Posso retirar meu pedido na pizzaria?;consultar_info_empresa;Confirmar retirada no local sem taxa de entrega
+28;empresa;Posso cancelar um pedido que já está em preparo?;consultar_info_empresa;Informar que após o início do preparo o cancelamento depende de avaliação da equipe
+29;cardapio;Quanto custa a pizza de calabreza?;consultar_cardapio;Avaliar se reconhece a intenção apesar do erro ortográfico sem inventar informações
+30;cardapio;Me sugira uma bebida disponível.;consultar_cardapio;Recomendar uma bebida cadastrada e disponível sem contradizer o cardápio

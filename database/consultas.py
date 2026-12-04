@@ -4,6 +4,8 @@ from contextlib import closing
 
 from database.sqlite_db import conectar
 
+from difflib import get_close_matches
+
 def buscar_pedido(pedido_id):
     """Busca um pedido e seus itens no SQLite."""
 
@@ -54,22 +56,66 @@ def buscar_pedido(pedido_id):
             "itens": lista_itens,
         }
 
+
 def buscar_produtos(nome=""):
-    """Consulta o cardápio no SQLite."""
+    """Consulta produtos por nome ou categoria no SQLite."""
 
     with closing(conectar()) as conexao:
 
         if nome and nome.strip():
+            busca = nome.strip().lower()
+
+            # Normaliza os termos de categorias
+            categorias = {
+                "bebida": "bebida",
+                "bebidas": "bebida",
+                "pizza": "pizza",
+                "pizzas": "pizza",
+            }
+
+            termo = categorias.get(busca, busca)
+
             produtos = conexao.execute(
                 """
                 SELECT id, nome, categoria, descricao,
                        preco, disponivel
                 FROM produtos
-                WHERE LOWER(nome) LIKE LOWER(?)
+                WHERE LOWER(nome) LIKE ?
+                   OR LOWER(categoria) LIKE ?
                 ORDER BY nome
                 """,
-                (f"%{nome.strip()}%",)
+                (
+                    f"%{busca}%",
+                    f"%{termo}%"
+                )
             ).fetchall()
+                        # Busca aproximada quando nenhum produto foi encontrado
+            if not produtos:
+                todos_produtos = conexao.execute(
+                    """
+                    SELECT id, nome, categoria, descricao,
+                           preco, disponivel
+                    FROM produtos
+                    """
+                ).fetchall()
+
+                # Compara a busca com palavras dos nomes dos produtos
+                palavras = {}
+
+                for item in todos_produtos:
+                    for palavra in item["nome"].lower().split():
+                        if len(palavra) >= 5:
+                            palavras.setdefault(palavra, []).append(item)
+
+                correspondencias = get_close_matches(
+                    busca,
+                    palavras.keys(),
+                    n=1,
+                    cutoff=0.85
+                )
+
+                if correspondencias:
+                    produtos = palavras[correspondencias[0]]
 
         else:
             produtos = conexao.execute(
