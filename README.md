@@ -93,6 +93,35 @@ GROQ_API_KEY=sua_chave_aqui
 
 **Atenção:** nunca publique a chave de API. O arquivo `.env` deve permanecer fora do controle de versão.
 
+### Inicialização do banco de dados
+
+O AtendeAI utiliza SQLite para armazenar informações fictícias sobre pedidos, produtos e funcionamento da pizzaria.
+
+Antes de executar a aplicação pela primeira vez, é necessário inicializar o banco de dados.
+
+Com o ambiente virtual ativado, execute na raiz do projeto:
+
+```powershell
+python -c "from database.sqlite_db import popular_banco; popular_banco()"
+```
+
+Esse comando cria as tabelas necessárias, caso ainda não existam, e importa os registros iniciais definidos em `database/delivery_data.py`.
+
+O banco será armazenado no arquivo `database/atendeai.db`.
+
+**Observações:**
+
+- Não é necessário instalar um servidor de banco de dados, pois o SQLite já está disponível no Python.
+- O arquivo `.db` não é enviado ao GitHub, sendo gerado localmente.
+- A inicialização precisa ser realizada apenas na primeira execução. A função verifica se os registros iniciais já foram importados.
+- A carga inicial não deve ser executada como mecanismo de atualização de dados após a ampliação da base.
+
+Após a inicialização, execute a aplicação:
+
+```powershell
+streamlit run app.py
+```
+
 ## 6. Executando a aplicação
 
 Com o ambiente virtual ativado:
