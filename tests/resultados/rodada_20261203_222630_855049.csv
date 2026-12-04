@@ -1,0 +1,4 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+27;Sim! A retirada no local está disponível. Você pode buscar seu pedido na pizzaria após a confirmação de que está pronto. Não há taxa adicional.;consultar_info_empresa;;1;1.09;1677;sucesso;
+28;Para avaliar se o seu pedido pode ser cancelado, preciso saber o número do pedido. Por favor, informe o número do pedido que deseja cancelar.;consultar_info_empresa;;1;1.18;1709;sucesso;
+29;A Pizza Calabresa custa **R$ 46,90**.;consultar_cardapio;;1;0.68;1523;sucesso;

@@ -1,0 +1,3 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+28;"O cancelamento pode ser solicitado antes do início do preparo do pedido.  
+Após essa etapa, é necessária uma avaliação da equipe para decidir se o pedido pode ser cancelado.";consultar_info_empresa;;1;1.02;1979;sucesso;

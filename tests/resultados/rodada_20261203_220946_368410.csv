@@ -1,0 +1,6 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+26;Sim! Entregamos no Jaraguá. A taxa de entrega para esse bairro é de R$ 7,00. Se precisar de mais alguma informação, é só falar.;consultar_info_empresa;;1;0.85;1308;sucesso;
+27;Para confirmar se o seu pedido pode ser retirado na loja, preciso do número do pedido. Por favor, informe o número do pedido.;nenhuma;;0;0.33;522;sucesso;
+28;Para verificar se o seu pedido pode ser cancelado, preciso saber o número do pedido. Poderia me informar, por favor?;nenhuma;;0;0.41;522;sucesso;
+29;Desculpe, não encontrei a pizza de calabreza no nosso cardápio. Se quiser, posso mostrar o cardápio completo ou ajudar com outra opção.;consultar_cardapio;;1;0.68;1100;sucesso;
+30;Desculpe, não encontrei nenhuma bebida cadastrada no cardápio. Se precisar de ajuda com outra categoria ou quiser ver o cardápio completo, é só me avisar!;consultar_cardapio;;1;0.72;1110;sucesso;

@@ -121,6 +121,23 @@ Após a inicialização, execute a aplicação:
 ```powershell
 streamlit run app.py
 ```
+### Ampliação dos dados
+
+Após inicializar o banco SQLite com os dados originais, execute:
+
+```powershell
+python -m database.ampliar_dados
+
+No arquivo real, mantenha os comandos em blocos Markdown, como fizemos anteriormente.
+
+O procedimento completo para alguém que acabou de clonar o projeto será:
+
+```powershell
+python -c "from database.sqlite_db import popular_banco; popular_banco()"
+
+python -m database.ampliar_dados
+
+streamlit run app.py
 
 ## 6. Executando a aplicação
 

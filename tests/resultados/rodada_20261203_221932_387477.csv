@@ -1,0 +1,10 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+30;"Uma boa opção de bebida disponível é a **Coca‑Cola Lata 350 ml**.  
+Ela custa R$ 6,50 e está em estoque. Se preferir algo diferente, também temos:
+
+- Coca‑Cola Zero 2 L – R$ 15,00  
+- Fanta Laranja 2 L – R$ 14,00  
+- Guaraná Antarctica Lata 350 ml – R$ 6,00  
+- Suco de Laranja 500 ml – R$ 9,90  
+
+Qual dessas você gostaria de adicionar ao seu pedido?";consultar_cardapio;;1;1.0;2120;sucesso;

@@ -1,0 +1,18 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+21;"O pedido **1010** está em **“Aguardando confirmação”**.  
+Itens: Pizza Pepperoni + Suco de Laranja 500 ml.  
+Total: R$ 64,80.  
+Previsão de entrega: **20:30**.";consultar_pedido;;1;1.15;1156;sucesso;
+22;Sim, o pedido **1014** foi cancelado. Se precisar de mais alguma coisa, é só falar.;consultar_pedido;;1;0.69;1112;sucesso;
+23;"**Pedido 1018**
+
+- Pizza Pepperoni  
+- Suco de Laranja 500 ml (3 unidades)
+
+**Total:** R$ 84,60  
+**Status:** Saiu para entrega  
+**Previsão de entrega:** 21:40
+
+Se precisar de mais alguma informação, é só falar!";consultar_pedido;;1;1.03;1191;sucesso;
+24;A Pizza Pepperoni custa R$ 54,90.;consultar_cardapio;;1;0.92;1114;sucesso;
+25;A água mineral está cadastrada no cardápio, porém atualmente não está disponível para pedido. Se precisar de outra bebida ou tiver mais alguma dúvida, é só falar!;consultar_cardapio;;1;0.73;1143;sucesso;
