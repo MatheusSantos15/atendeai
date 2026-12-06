@@ -1,0 +1,8 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+1;"O pedido **1001** está **Em preparo**.  
+Itens: Pizza Marguerita + Coca‑Cola Lata 350ml.  
+Total: R$ 51,40.  
+Previsão de entrega: 20:15.";consultar_pedido;;1;0.91;1830;sucesso;
+24;A Pizza Pepperoni custa **R$ 54,90**.;consultar_cardapio;;1;0.68;1800;sucesso;
+28;"Não é possível cancelar um pedido que já está em preparo.  
+A política de cancelamento da Pizzaria Pirituba permite solicitar o cancelamento apenas antes do início do preparo. Após essa etapa, a equipe avalia a possibilidade de cancelamento.";consultar_info_empresa;;1;0.74;1995;sucesso;
