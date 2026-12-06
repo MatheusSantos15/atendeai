@@ -1,0 +1,93 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+1;"O pedido **1001** está **Em preparo**.  
+Itens: Pizza Marguerita + Coca‑Cola Lata 350 ml.  
+Total: R$ 51,40.  
+Previsão de entrega: **20:15**.";consultar_pedido;1;1;1.33;1832;sucesso;
+2;Desculpe, mas não encontramos nenhum pedido com o número **9999** em nosso sistema. Se precisar de ajuda com outro pedido ou tiver mais alguma dúvida, estou à disposição.;consultar_pedido;1;1;0.81;1771;sucesso;
+3;A Pizza Calabresa custa R$ 46,90.;consultar_cardapio;1;1;0.86;1815;sucesso;
+4;Sim! Aceitamos pagamento via Pix, além de cartão de crédito, cartão de débito, dinheiro e retirada no local. Se precisar de mais alguma informação, é só falar.;consultar_info_empresa;1;1;0.73;1970;sucesso;
+5;Olá! Tudo bem, e você? Como posso ajudar hoje?;nenhuma;1;1;0.34;839;sucesso;
+6;"O pedido **1002** já saiu para entrega.  
+- Itens: Pizza Calabresa + Guaraná Antarctica Lata 350ml  
+- Total: R$ 52,90  
+- Previsão de entrega: 19:50  
+
+Se precisar de mais alguma informação, é só falar!";consultar_pedido;1;1;0.72;1851;sucesso;
+7;"Pedido 1003 encontrado:  
+- Itens: Pizza Quatro Queijos  
+- Total: R$ 53,90  
+- Status: Entregue (entregue às 19:10)";consultar_pedido;1;1;0.76;1819;sucesso;
+8;Seu pedido (1001) está **Em preparo**. A previsão de entrega é às **20:15**. Se precisar de mais alguma coisa, é só falar!;consultar_pedido;1;1;0.87;1825;sucesso;
+9;Desculpe, mas o Sprite Lata 350 ml não está disponível no momento. Se precisar de outra bebida, posso ajudar a encontrar algo que esteja em estoque.;consultar_cardapio;1;1;0.61;1825;sucesso;
+10;"Oferecemos uma variedade de pizzas, incluindo:
+
+- **Pizza Calabresa** – 46,9  
+- **Pizza Marguerita** – 44,9  
+- **Pizza Frango com Catupiry** – 49,9  
+- **Pizza Portuguesa** – 51,9  
+- **Pizza Quatro Queijos** – 53,9  
+- **Pizza Pepperoni** – 54,9  
+- **Pizza Vegetariana** – 48,9  
+- **Pizza Chocolate** (doce) – 42,9  
+
+Se quiser ver o cardápio completo ou saber mais sobre algum item, é só me avisar!";consultar_cardapio;1;1;0.77;2760;sucesso;
+11;"Segue o cardápio completo da Pizzaria Pirituba:
+
+| ID | Produto | Categoria | Descrição | Preço | Disponível |
+|----|---------|-----------|-----------|-------|------------|
+| 106 | Coca‑Cola Lata 350ml | Bebidas | Refrigerante de cola em lata de 350ml | R$ 6,50 | Sim |
+| 110 | Coca‑Cola Zero 2L | Bebidas | Refrigerante de cola zero açúcar garrafa de 2 L | R$ 15,00 | Sim |
+| 109 | Fanta Laranja 2L | Bebidas | Refrigerante de laranja garrafa de 2 L | R$ 14,00 | Sim |
+| 107 | Guaraná Antarctica Lata 350ml | Bebidas | Refrigerante de guaraná em lata de 350ml | R$ 6,00 | Sim |
+| 102 | Pizza Calabresa | Pizzas | Molho de tomate, muçarela, calabresa fatiada, cebola e orégano | R$ 46,90 | Sim |
+| 105 | Pizza Frango com Catupiry | Pizzas | Molho de tomate, muçarela, frango desfiado e catupiry | R$ 49,90 | Sim |
+| 101 | Pizza Marguerita | Pizzas | Molho de tomate, muçarela, rodelas de tomate e manjericão | R$ 44,90 | Sim |
+| 103 | Pizza Portuguesa | Pizzas | Molho de tomate, muçarela, presunto, ovos, palmito, ervilha e cebola | R$ 51,90 | Sim |
+| 104 | Pizza Quatro Queijos | Pizzas | Molho de tomate, muçarela, catupiry, gorgonzola e parmesão ralado | R$ 53,90 | Sim |
+| 110 | Pizza Chocolate | Pizza doce | Pizza doce coberta com chocolate | R$ 42,90 | Sim |
+| 111 | Pizza Pepperoni | Pizza | Pizza com pepperoni e mussarela | R$ 54,90 | Sim |
+| 112 | Pizza Vegetariana | Pizza | Pizza com legumes, mussarela e azeitonas | R$ 48,90 | Sim |
+| 108 | Sprite Lata 350ml | Bebidas | Refrigerante de limão em lata de 350ml | R$ 6,00 | Não |
+| 109 | Suco de Laranja 500 ml | Bebida | Suco de laranja em embalagem de 500 ml | R$ 9,90 | Sim |
+| 110 | Água Mineral 500 ml | Bebida | Água mineral sem gás | R$ 4,50 | Não |
+
+Qualquer dúvida ou pedido, é só falar!";consultar_cardapio;1;1;1.32;3242;sucesso;
+12;Desculpe, não temos hambúrguer no nosso cardápio. Se quiser, posso indicar outras opções de pizza ou acompanhamento.;consultar_cardapio;1;1;0.67;1765;sucesso;
+13;"**Horário de funcionamento**
+
+- **Segunda a quinta:** 18:00 – 23:00  
+- **Sexta a domingo:** 18:00 – 00:00  
+
+Se precisar de mais alguma informação, é só falar!";consultar_info_empresa;1;1;0.7;1991;sucesso;
+14;O tempo médio de preparo de uma pizza na Pizzaria Pirituba é de **30 a 45 minutos**.;consultar_info_empresa;1;1;0.68;1964;sucesso;
+15;Formas de pagamento aceitas: Pix, Cartão de Crédito, Cartão de Débito e Dinheiro.;consultar_info_empresa;1;1;0.65;1964;sucesso;
+16;Para verificar o status do seu pedido, preciso do número do pedido. Poderia me informar, por favor?;nenhuma;1;1;0.46;853;sucesso;
+17;Para te ajudar com os preços, poderia me dizer qual produto ou categoria você está interessado?;nenhuma;1;1;0.36;874;sucesso;
+18;Claro! Para que eu possa verificar, poderia me informar o número do seu pedido?;nenhuma;0;1;0.32;867;sucesso;Pergunta ambigua: solicitou numero de pedido sem contexto.
+19;De nada! Se precisar de mais alguma coisa, é só chamar. Bom dia!;nenhuma;1;1;0.3;847;sucesso;
+20;Desculpe, mas não tenho acesso a informações meteorológicas. Posso ajudar com algo relacionado à Pizzaria Pirituba?;nenhuma;1;1;0.47;870;sucesso;
+21;"O pedido **1010** está em **“Aguardando confirmação”**.  
+- Itens: Pizza Pepperoni + Suco de Laranja 500 ml  
+- Total: R$ 64,80  
+- Previsão de entrega: 20:30  
+
+Se precisar de mais alguma informação, é só falar!";consultar_pedido;1;1;0.65;1848;sucesso;
+22;Sim, o pedido **1014** foi cancelado. Se precisar de mais alguma informação, é só falar.;consultar_pedido;1;1;0.67;1791;sucesso;
+23;"**Pedido 1018**
+
+- Pizza Pepperoni  
+- Suco de Laranja 500 ml (3 unidades)
+
+**Total:** R$ 84,60  
+**Status:** Saiu para entrega  
+**Previsão de entrega:** 21:40
+
+Se precisar de mais alguma informação, é só falar!";consultar_pedido;1;1;0.79;1865;sucesso;
+24;A Pizza Pepperoni custa R$ 54,90.;consultar_cardapio;1;1;0.73;1794;sucesso;
+25;Desculpe, não encontrei “água mineral” no nosso cardápio. Se precisar de outra bebida ou tiver alguma outra dúvida, é só falar!;consultar_cardapio;0;1;0.78;1770;sucesso;"Busca da agua mineral retornou vazia; produto cadastrado."
+26;Sim! Entregamos no Jaraguá. A taxa de entrega para esse bairro é de R$ 7,00. Se precisar de mais alguma informação, é só falar.;consultar_info_empresa;1;1;0.64;1986;sucesso;
+27;Sim! Você pode retirar seu pedido na pizzaria. A retirada no local está disponível, sem taxa adicional. Basta confirmar que o pedido está pronto e você pode buscá‑lo no horário de funcionamento. Se precisar de mais alguma informação, é só falar!;consultar_info_empresa;1;1;0.58;1992;sucesso;
+28;"O cancelamento só pode ser solicitado antes do início do preparo.  
+Se o pedido já estiver em preparo, a equipe avaliará a possibilidade de cancelamento, mas não há garantia de que será possível.";consultar_info_empresa;1;1;0.66;1985;sucesso;
+29;A Pizza Calabresa custa R$ 46,90.;consultar_cardapio;1;1;0.66;1819;sucesso;
+30;Uma boa opção de bebida disponível é a **Coca‑Cola Lata 350 ml** por R$ 6,50. Se preferir algo diferente, temos também a **Guaraná Antarctica Lata 350 ml** (R$ 6,00) ou a **Coca‑Cola Zero 2 L** (R$ 15,00). Todas estão disponíveis no momento.;consultar_cardapio;1;1;1.01;2711;sucesso;

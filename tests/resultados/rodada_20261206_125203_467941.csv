@@ -1,0 +1,30 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+21;"O pedido **1010** está em **Aguardando confirmação**.  
+Itens: Pizza Pepperoni + Suco de Laranja 500 ml.  
+Total: R$ 64,80.  
+Previsão de entrega: 20:30.";consultar_pedido;;1;0.87;1833;sucesso;
+22;Sim, o pedido **1014** foi cancelado. Se precisar de mais alguma informação ou quiser fazer um novo pedido, é só falar!;consultar_pedido;;1;0.64;1793;sucesso;
+23;"**Pedido 1018**
+
+- Pizza Pepperoni  
+- Suco de Laranja 500 ml (3 unidades)
+
+**Total:** R$ 84,60  
+**Status:** Saiu para entrega  
+**Previsão de entrega:** 21:40
+
+Se precisar de mais alguma informação, é só falar!";consultar_pedido;;1;0.64;1871;sucesso;
+24;A Pizza Pepperoni custa **R$ 54,90**.;consultar_cardapio;;1;0.71;1794;sucesso;
+25;Desculpe, não encontrei “água mineral” no cardápio. Se precisar de outra bebida ou tiver mais alguma dúvida, é só falar!;consultar_cardapio;;1;0.71;1769;sucesso;
+26;"Sim! Entregamos no Jaraguá.  
+A taxa de entrega para esse bairro é de R$ 7,00. Se preferir, pode retirar no local sem custo.";consultar_info_empresa;;1;0.9;1987;sucesso;
+27;"Sim! Você pode retirar seu pedido na própria pizzaria.  
+- **Horário**: de segunda a quinta, das 18h às 23h; de sexta a domingo, das 18h às 00h.  
+- **Taxa**: nenhuma, a retirada é gratuita.  
+- **Observação**: o pedido deve estar pronto e confirmado antes da retirada.  
+
+Se precisar de mais alguma informação, é só falar!";consultar_info_empresa;;1;0.88;2037;sucesso;
+28;"O cancelamento só pode ser solicitado antes do início do preparo.  
+Se o pedido já estiver em preparo, a equipe avaliará a possibilidade de cancelamento.";consultar_info_empresa;;1;0.69;1976;sucesso;
+29;A Pizza Calabresa custa R$ 46,90.;consultar_cardapio;;1;0.55;1813;sucesso;
+30;Uma boa opção de bebida disponível é a **Coca‑Cola Lata 350 ml**, que custa R$ 6,50. Se preferir algo diferente, também temos a **Guaraná Antarctica Lata 350 ml** por R$ 6,00. Ambas estão disponíveis no nosso cardápio.;consultar_cardapio;;1;0.72;2693;sucesso;

@@ -1,0 +1,36 @@
+﻿id;resposta_obtida;ferramenta_executada;resposta_correta;ferramenta_correta;tempo_segundos;tokens;status_execucao;observacoes
+11;"Segue o cardápio completo da Pizzaria Pirituba:
+
+| ID | Produto | Categoria | Descrição | Preço | Disponível |
+|----|---------|-----------|-----------|-------|------------|
+| 106 | Coca‑Cola Lata 350ml | Bebidas | Refrigerante de cola em lata de 350ml | R$ 6,50 | Sim |
+| 110 | Coca‑Cola Zero 2L | Bebidas | Refrigerante de cola zero açúcar garrafa de 2 l | R$ 15,00 | Sim |
+| 109 | Fanta Laranja 2L | Bebidas | Refrigerante de laranja garrafa de 2 l | R$ 14,00 | Sim |
+| 107 | Guaraná Antarctica Lata 350ml | Bebidas | Refrigerante de guaraná em lata de 350ml | R$ 6,00 | Sim |
+| 102 | Pizza Calabresa | Pizzas | Molho de tomate, muçarela, calabresa fatiada, cebola e orégano | R$ 46,90 | Sim |
+| 105 | Pizza Frango com Catupiry | Pizzas | Molho de tomate, muçarela, frango desfiado e catupiry | R$ 49,90 | Sim |
+| 101 | Pizza Marguerita | Pizzas | Molho de tomate, muçarela, rodelas de tomate e manjericão | R$ 44,90 | Sim |
+| 103 | Pizza Portuguesa | Pizzas | Molho de tomate, muçarela, presunto, ovos, palmito, ervilha e cebola | R$ 51,90 | Sim |
+| 104 | Pizza Quatro Queijos | Pizzas | Molho de tomate, muçarela, catupiry, gorgonzola e parmesão ralado | R$ 53,90 | Sim |
+| 110 | Pizza Chocolate | Pizza doce | Pizza doce coberta com chocolate | R$ 42,90 | Sim |
+| 111 | Pizza Pepperoni | Pizza | Pizza com pepperoni e mussarela | R$ 54,90 | Sim |
+| 112 | Pizza Vegetariana | Pizza | Pizza com legumes, mussarela e azeitonas | R$ 48,90 | Sim |
+| 108 | Sprite Lata 350ml | Bebidas | Refrigerante de limão em lata de 350ml | R$ 6,00 | Não |
+| 109 | Suco de Laranja 500 ml | Bebida | Suco de laranja em embalagem de 500 ml | R$ 9,90 | Sim |
+| 110 | Água Mineral 500 ml | Bebida | Água mineral sem gás | R$ 4,50 | Não |
+
+Qualquer dúvida ou pedido, é só falar!";consultar_cardapio;;1;1.58;3242;sucesso;
+12;Desculpe, mas não temos hambúrguer em nosso cardápio. Se quiser, posso mostrar as opções de pizza ou outros itens disponíveis.;consultar_cardapio;;1;0.83;1767;sucesso;
+13;"O horário de funcionamento da Pizzaria Pirituba é:
+
+- **Segunda a quinta-feira:** 18:00 às 23:00  
+- **Sexta a domingo:** 18:00 às 00:00  
+
+Se precisar de mais alguma informação, é só falar!";consultar_info_empresa;;1;0.61;1997;sucesso;
+14;O tempo médio de preparo de uma pizza na Pizzaria Pirituba é de **30 a 45 minutos**.;consultar_info_empresa;;1;0.76;1963;sucesso;
+15;Formas de pagamento aceitas: Pix, Cartão de Crédito, Cartão de Débito e Dinheiro.;consultar_info_empresa;;1;0.6;1964;sucesso;
+16;Para verificar o status do seu pedido, preciso saber o número do pedido. Poderia me informar, por favor?;nenhuma;;1;0.37;854;sucesso;
+17;Para eu poder informar o preço, preciso saber qual produto você está interessado. Você pode me dizer o nome da pizza ou outro item que deseja?;nenhuma;;1;0.56;865;sucesso;
+18;Claro! Para que eu possa verificar, poderia me informar o número do seu pedido?;nenhuma;;1;0.32;867;sucesso;
+19;De nada! Se precisar de mais alguma coisa, é só chamar.;nenhuma;;1;0.29;844;sucesso;
+20;Desculpe, mas não tenho acesso a informações sobre previsão do tempo. Se precisar de ajuda com algo relacionado à pizzaria, estou à disposição!;nenhuma;;1;0.31;873;sucesso;
