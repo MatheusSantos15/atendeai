@@ -133,14 +133,15 @@ FUNCOES = {
 }
 
 
-def executar_pergunta(pergunta, api_key):
+def executar_pergunta(pergunta, api_key, historico=None):
     """Executa uma pergunta utilizando o LLM e as ferramentas."""
 
     client = Groq(api_key=api_key, max_retries=0)
 
     mensagens_api = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": pergunta},
+    {"role": "system", "content": SYSTEM_PROMPT},
+    *(historico or []),
+    {"role": "user", "content": pergunta},
     ]
 
     ferramentas_executadas = []
